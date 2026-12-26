@@ -4,17 +4,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>contact for reservation</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body img src="./image/gofere.jpg.png" bgcolor="black" text="goldenrod" align="center">
-    <nav align="center">
-         <a href="index.html">Home</a> |
-    <a href="service.html">Services</a> |
-    <a href="barber.html">barbers</a> |
+    <nav >
+         <a href="index.html">Home</a> 
+    <a href="service.html">Services</a> 
+    <a href="barber.html">barbers</a> 
     <a href="contact for reservation.html">Contact for reservation</a>
     </nav>
     <br>
-    <img src="./image/gofere.jpg.png" >
+    <main class="conMain">
+        <div class="conText">
+    
     
 <h1>Contact Us</h1>
 <p>To make a reservation please contact us using the information below:</p>
@@ -26,8 +29,27 @@
 
     <p>Monday - Friday: 9:00 AM - 8:30 PM</p>
     <p>Saturday: 9:00 AM - 5:00 PM</p>
-    <p>Sunday: closed</p>
-<hr>
+    <p>Sunday: 11:00 AM - 5:00 PM</p>
+       <h2>Make a Reservation</h2>
+
+            <form class="reservationForm">
+
+                <label for="name">Your Name:</label>
+                <input type="text" id="name" name="name" required>
+<br>
+                <label for="date">Reservation Date:</label>
+                <input type="date" id="date" name="date" required>
+<br>
+                <label for="phone">Phone Number:</label><br>
+<input type="tel" id="phone" name="phone" required> 
+
+                <input type="submit" value="Book Now">
+            </form>
+        </div>
+        <img class="conImg" src="./image/gofere.jpg.png" >
+    </main>
+            <hr>
+
     <footer>
     <p align="center">Contact us for more information and to book an appointment.</p>  
     </footer>
